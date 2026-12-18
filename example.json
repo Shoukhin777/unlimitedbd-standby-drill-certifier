@@ -1,0 +1,38 @@
+{
+  "events": [
+    {
+      "sequence": 0,
+      "drill_id": "d1",
+      "event": "primary_healthy",
+      "owner": "primary",
+      "integrity": true,
+      "production_promotion": false
+    },
+    {
+      "sequence": 1,
+      "drill_id": "d1",
+      "event": "drill_standby",
+      "owner": "primary",
+      "integrity": true,
+      "production_promotion": false
+    },
+    {
+      "sequence": 2,
+      "drill_id": "d1",
+      "event": "drill_returned",
+      "owner": "primary",
+      "integrity": true,
+      "production_promotion": false
+    },
+    {
+      "sequence": 3,
+      "drill_id": "d1",
+      "event": "primary_healthy",
+      "owner": "primary",
+      "integrity": true,
+      "production_promotion": false
+    }
+  ],
+  "expected_owner": "primary",
+  "drill_id": "d1"
+}

@@ -1,0 +1,11 @@
+# Standby Drill Certifier
+
+> Validate an isolated standby handoff drill against monotonic role events, verified recovery evidence and explicit non-production constraints.
+
+- README.md: interface and limitations
+- core.py: pure evaluation function
+- example.json: synthetic input
+- cases.json: contract fixtures
+- test_core.py: local tests
+
+No execution or publication authority is granted. Does not certify real production failover or recommend promotion. The operator must verify event authenticity, fencing and live recovery separately.
